@@ -17,6 +17,16 @@ AutoShutdown is a Python-based application designed to automatically shut down a
 
 ## 🔹 Installation
 
-1. Clone the repository:
-```bash
-git clone https://github.com/benjiecabajar/pc-auto-shutdown-for-computer-cafe.git
+Download `AutoShutdown-1.6-Setup.exe` from the releases page and run it. The installer adds
+AutoShutdown to the Windows Start Menu, offers to create a desktop shortcut, and enables
+automatic startup by default. The startup option can be changed during installation or from
+the app's **Start with Windows** switch.
+
+To rebuild the installer from source, run:
+
+```powershell
+.\build_setup.ps1
+```
+
+This requires the project virtual environment, PyInstaller, and Inno Setup 6 or 7. The generated
+installer is written to `release\AutoShutdown-1.6-Setup.exe`.
