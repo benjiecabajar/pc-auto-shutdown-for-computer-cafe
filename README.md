@@ -12,7 +12,6 @@ AutoShutdown is a Python-based application designed to automatically shut down a
 - **Noise Prevention (Optional)**: Detects loud noise and warns users (requires `sounddevice` and `numpy`).  
 - **Start with Windows**: Option to launch app automatically when Windows starts.  
 - **Update & Feedback Links**: Quick access to GitHub releases and developer contact.  
-
 ---
 
 ## 🔹 Installation
