@@ -1,7 +1,0 @@
-{
-    "pin": "1212",
-    "message": "pastilan",
-    "timeout": 10,
-    "startup_enabled": false,
-    "noise_detector_enabled": false
-}

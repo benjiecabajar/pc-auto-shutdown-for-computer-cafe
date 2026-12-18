@@ -1,0 +1,10 @@
+*
+!*/
+
+!.gitignore
+
+!AUTO SHUTDOWN (DOWNLOAD)/
+!AUTO SHUTDOWN (DOWNLOAD)/**
+
+!release/
+!release/**
